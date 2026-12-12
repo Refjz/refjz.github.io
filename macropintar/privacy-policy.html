@@ -8,7 +8,7 @@
 <!-- ===================== BAHASA INDONESIA ===================== -->
 <section id="id" lang="id">
 <h1>Kebijakan Privasi Macro Pintar</h1>
-<p><b>Berlaku sejak:</b> 28 November 2026<br><b>Aplikasi:</b> Macro Pintar (com.macropintar)<br><b>Pengendali data:</b> pengembang Macro Pintar<br><b>Kontak:</b> <a href="mailto:rian.hadi.w@gmail.com">rian.hadi.w@gmail.com</a></p>
+<p><b>Berlaku sejak:</b> 12 Desember 2026<br><b>Aplikasi:</b> Macro Pintar (com.macropintar)<br><b>Pengendali data:</b> pengembang Macro Pintar<br><b>Kontak:</b> <a href="mailto:rian.hadi.w@gmail.com">rian.hadi.w@gmail.com</a></p>
 
 <p>Macro Pintar adalah aplikasi otomatisasi (macro) untuk Android. Kebijakan ini menjelaskan data apa yang diakses aplikasi, untuk apa, dan ke mana data itu dikirim. Singkatnya: <b>kami tidak punya server, tidak meminta akun, dan tidak memakai analitik.</b> Aplikasi menampilkan iklan dari Google AdMob (lihat bagian 4). Data macro kamu disimpan di HP kamu, kecuali kamu sendiri mengaktifkan fitur yang mengirim data ke layanan pilihanmu. Kebijakan ini berlaku untuk pengguna di semua negara.</p>
 
@@ -22,15 +22,16 @@
 </ol>
 
 <h2>1. Layanan Aksesibilitas</h2>
-<p>Macro Pintar memakai API Layanan Aksesibilitas Android (AccessibilityService) untuk fungsi utamanya, yaitu menjalankan macro yang kamu buat:</p>
+<p>Macro Pintar memakai API Layanan Aksesibilitas Android (AccessibilityService) untuk fungsi utamanya: menjalankan, menguji, dan merekam macro yang kamu buat. Sebelum layanan diaktifkan, aplikasi menampilkan dialog pengungkapan yang menjelaskan data di bawah ini dan meminta persetujuanmu (Setuju/Tolak).</p>
+<p><b>Data yang dikumpulkan dan dibaca lewat API ini:</b></p>
 <ul>
-<li>membaca isi layar (teks, ID, dan deskripsi tombol) supaya macro bisa menemukan tombol yang benar;</li>
-<li>melakukan ketukan, geser, dan tombol navigasi atas nama kamu saat macro berjalan;</li>
-<li>merekam ketukanmu saat kamu menekan tombol Rekam (isi kolom kata sandi tidak pernah direkam);</li>
-<li>mengambil screenshot untuk pengenalan teks (OCR) dan pencarian gambar/ikon;</li>
-<li>membaca notifikasi yang masuk, termasuk isi SMS dan kode OTP, hanya bila kamu membuat pemicu notifikasi atau SMS. Isi notifikasi dicocokkan dengan pemicu di HP; kode OTP bisa disalin ke clipboard atau diketik oleh macro bila kamu mengaturnya.</li>
+<li><b>Konten layar aplikasi lain:</b> teks, tombol, ID elemen, dan screenshot. Ini bisa mencakup <b>pesan dalam aplikasi lain</b> (chat, email, SMS yang tampil di layar) dan <b>konten buatan pengguna lainnya</b> (postingan, komentar, foto, dan dokumen yang tampil di layar).</li>
+<li><b>Isi notifikasi yang masuk</b>, termasuk pesan, SMS, dan kode OTP.</li>
+<li><b>Aplikasi terinstal:</b> daftar aplikasi di HP-mu dan nama aplikasi yang sedang terbuka.</li>
+<li><b>Interaksi:</b> ketukan, geseran, dan teks yang kamu ketik saat kamu menekan Rekam. Isi kolom kata sandi tidak pernah dibaca atau direkam.</li>
 </ul>
-<p>Data ini hanya diproses saat kamu menjalankan, menguji, atau merekam macro, dan saat jadwal atau pemicu yang kamu buat sendiri berjalan. OCR berjalan di HP memakai Google ML Kit. Untuk aksara Cina, Jepang, Korea, dan Devanagari, model OCR diunduh oleh layanan Google Play saat pertama dipakai; gambar layar tetap diproses di HP. Data dari layanan aksesibilitas tidak dijual, tidak dipakai untuk iklan, dan tidak dikirim ke mana pun, kecuali lewat fitur opsional di bagian 3 yang kamu aktifkan sendiri.</p>
+<p><b>Untuk apa:</b> menemukan tombol atau teks yang dituju macro lalu mengetuk, menggeser, mengetik, dan menekan tombol navigasi atas namamu; mengenali teks (OCR) dan gambar/ikon di screenshot; mengambil teks dari layar atau notifikasi (mis. kode OTP) ke dalam macro, hanya bila kamu membuat langkah atau pemicu itu; membuka aplikasi lewat namanya dan menjalankan pemicu saat aplikasi tertentu dibuka; mengubah rekamanmu menjadi langkah macro. Macro hanya menjalankan langkah yang kamu buat, rekam, atau setujui, persis seperti yang tertulis.</p>
+<p><b>Penyimpanan dan berbagi:</b> data hanya dibaca saat kamu menjalankan, menguji, atau merekam macro, dan saat jadwal atau pemicu yang kamu buat sendiri berjalan. Isi notifikasi hanya disimpan di memori (40 terakhir). Macro, rekaman, dan riwayat jalan (dengan screenshot) disimpan di HP-mu dan terhapus saat kamu menghapusnya atau mencopot aplikasi. Data ini tidak dikirim ke server kami (kami tidak punya server). OCR berjalan di HP memakai Google ML Kit. Untuk aksara Cina, Jepang, Korea, dan Devanagari, model OCR diunduh oleh layanan Google Play saat pertama dipakai; gambar layar tetap diproses di HP. Data dari layanan aksesibilitas tidak dijual, tidak dibagikan ke pihak lain untuk tujuan lain, tidak dipakai untuk iklan, dan hanya keluar dari HP lewat fitur opsional di bagian 3 yang kamu pakai sendiri.</p>
 
 <h2>2. Data yang disimpan di HP</h2>
 <ul>
@@ -47,7 +48,7 @@
 <h2>3. Fitur opsional yang mengirim data</h2>
 <p>Fitur di bawah ini mati secara bawaan dan hanya mengirim data setelah kamu mengaktifkan atau memakainya:</p>
 <ul>
-<li><b>Asisten AI</b> (buat macro dari kalimat, bantu saat macet, perbaikan selector): teks perintahmu, isi teks layar, dan bisa juga screenshot layar dikirim ke penyedia AI yang kamu pilih dengan API key milikmu sendiri: Anthropic (Claude), OpenAI atau server yang kompatibel, Google (Gemini), atau server Ollama milikmu. Data itu tunduk pada kebijakan privasi penyedia tersebut. Pilihan AI lokal berjalan sepenuhnya di HP; file modelnya kamu unduh sendiri (misalnya dari Hugging Face).</li>
+<li><b>Asisten AI</b> (buat macro dari kalimat untuk kamu tinjau; AI tidak pernah menjalankan aksi di layar sendiri): teks perintahmu, isi teks layar, dan bisa juga screenshot layar dikirim ke penyedia AI yang kamu pilih dengan API key milikmu sendiri: Anthropic (Claude), OpenAI atau server yang kompatibel, Google (Gemini), atau server Ollama milikmu. Data itu tunduk pada kebijakan privasi penyedia tersebut. Pilihan AI lokal berjalan sepenuhnya di HP; file modelnya kamu unduh sendiri (misalnya dari Hugging Face).</li>
 <li><b>Backup Google Drive:</b> bila kamu menyambungkan akun Google, macro dan jadwalnya disimpan di folder data aplikasi tersembunyi di Google Drive milikmu (izin <code>drive.appdata</code>; aplikasi tidak bisa melihat file Drive lainnya). Kamu bisa memutus sambungan kapan saja di Pengaturan aplikasi atau di akun Google-mu.</li>
 <li><b>Perintah suara:</b> mikrofon hanya menyala beberapa detik setelah kamu menekan tombol 🎤 atau menggoyang HP (bila pemicu itu kamu aktifkan). Suara diubah menjadi teks oleh layanan pengenalan suara di HP-mu (biasanya Google); aplikasi meminta pemrosesan offline bila tersedia. Rekaman suara tidak disimpan oleh Macro Pintar.</li>
 <li><b>Notifikasi webhook / Telegram / laporan harian:</b> ringkasan hasil, log, dan (bila diminta) screenshot dikirim ke alamat webhook atau bot Telegram yang kamu atur.</li>
@@ -101,7 +102,7 @@
 <!-- ===================== ENGLISH ===================== -->
 <section id="en" lang="en">
 <h1>Macro Pintar Privacy Policy</h1>
-<p><b>Effective date:</b> November 28, 2026<br><b>App:</b> Macro Pintar (com.macropintar)<br><b>Data controller:</b> the developer of Macro Pintar<br><b>Contact:</b> <a href="mailto:rian.hadi.w@gmail.com">rian.hadi.w@gmail.com</a></p>
+<p><b>Effective date:</b> December 12, 2026<br><b>App:</b> Macro Pintar (com.macropintar)<br><b>Data controller:</b> the developer of Macro Pintar<br><b>Contact:</b> <a href="mailto:rian.hadi.w@gmail.com">rian.hadi.w@gmail.com</a></p>
 
 <p>Macro Pintar is an automation (macro) app for Android. This policy explains what data the app accesses, why, and where it goes. In short: <b>we have no servers, require no account, and use no analytics.</b> The app shows ads from Google AdMob (see section 4). Your macro data stays on your phone unless you turn on a feature that sends data to a service you choose. This policy applies to users in every country.</p>
 
@@ -115,15 +116,16 @@
 </ol>
 
 <h2>1. Accessibility Service</h2>
-<p>Macro Pintar uses the Android Accessibility Service API (AccessibilityService) for its core function, running the macros you create:</p>
+<p>Macro Pintar uses the Android Accessibility Service API (AccessibilityService) for its core function: running, testing and recording the macros you create. Before the service is turned on, the app shows a disclosure dialog that explains the data below and asks for your consent (Agree/Decline).</p>
+<p><b>Data collected and read through this API:</b></p>
 <ul>
-<li>reading screen content (text, IDs and button descriptions) so a macro can find the right button;</li>
-<li>performing taps, swipes and navigation buttons on your behalf while a macro runs;</li>
-<li>recording your taps when you press Record (password fields are never recorded);</li>
-<li>taking screenshots for on-device text recognition (OCR) and image/icon search;</li>
-<li>reading incoming notifications, including SMS text and OTP codes, only if you create a notification or SMS trigger. Notification content is matched against your trigger on the phone; an OTP code can be copied to the clipboard or typed by the macro if you set it up that way.</li>
+<li><b>Screen content of other apps:</b> text, buttons, element IDs and screenshots. This can include <b>messages in other apps</b> (chats, emails, SMS shown on screen) and <b>other user-generated content</b> (posts, comments, photos and documents shown on screen).</li>
+<li><b>The content of incoming notifications</b>, including messages, SMS and OTP codes.</li>
+<li><b>Installed apps:</b> the list of apps on your phone and the name of the app currently open.</li>
+<li><b>Interactions:</b> taps, swipes and the text you type while you press Record. Password fields are never read or recorded.</li>
 </ul>
-<p>This data is only processed while you run, test or record a macro, and when a schedule or trigger you created fires. OCR runs on the device using Google ML Kit. For Chinese, Japanese, Korean and Devanagari scripts, the OCR model is downloaded by Google Play services the first time it is needed; screen images are still processed on the device. Accessibility data is never sold, never used for advertising, and never sent anywhere except through the optional features in section 3 that you turn on yourself.</p>
+<p><b>What it is used for:</b> finding the button or text a macro targets, then tapping, swiping, typing and pressing navigation buttons on your behalf; recognizing text (OCR) and images/icons in screenshots; taking text from the screen or a notification (e.g. an OTP code) into a macro, only if you create that step or trigger; opening apps by name and running triggers when a specific app is opened; turning your recording into macro steps. Macros only run the steps you create, record or approve, exactly as written.</p>
+<p><b>Storage and sharing:</b> data is only read while you run, test or record a macro, and when a schedule or trigger you created fires. Notification content is kept in memory only (last 40). Macros, recordings and run history (with screenshots) are stored on your phone and deleted when you delete them or uninstall the app. This data is not sent to our servers (we have none). OCR runs on the device using Google ML Kit. For Chinese, Japanese, Korean and Devanagari scripts, the OCR model is downloaded by Google Play services the first time it is needed; screen images are still processed on the device. Accessibility data is never sold, never shared with third parties for other purposes, never used for advertising, and only leaves the phone through the optional features in section 3 that you use yourself.</p>
 
 <h2>2. Data stored on your phone</h2>
 <ul>
@@ -140,7 +142,7 @@
 <h2>3. Optional features that send data</h2>
 <p>The features below are off by default and only send data after you turn them on or use them:</p>
 <ul>
-<li><b>AI assistant</b> (create macros from a sentence, help when stuck, selector repair): your request, the screen text, and possibly a screenshot are sent to the AI provider you choose, using your own API key: Anthropic (Claude), OpenAI or a compatible server, Google (Gemini), or your own Ollama server. That data is subject to the provider's privacy policy. The local AI option runs entirely on the phone; you download the model file yourself (for example from Hugging Face).</li>
+<li><b>AI assistant</b> (create macros from a sentence for you to review; AI never performs on-screen actions by itself): your request, the screen text, and possibly a screenshot are sent to the AI provider you choose, using your own API key: Anthropic (Claude), OpenAI or a compatible server, Google (Gemini), or your own Ollama server. That data is subject to the provider's privacy policy. The local AI option runs entirely on the phone; you download the model file yourself (for example from Hugging Face).</li>
 <li><b>Google Drive backup:</b> if you connect a Google account, your macros and their schedules are stored in a hidden app-data folder in your own Google Drive (<code>drive.appdata</code> scope; the app cannot see your other Drive files). You can disconnect at any time in the app's settings or in your Google account.</li>
 <li><b>Voice commands:</b> the microphone is only on for a few seconds after you press the 🎤 button or shake the phone (if you enabled that trigger). Speech is turned into text by your phone's speech recognition service (usually Google); the app asks for offline processing when available. Macro Pintar does not store voice recordings.</li>
 <li><b>Webhook / Telegram / daily-report notifications:</b> a result summary, logs and (if requested) a screenshot are sent to the webhook URL or Telegram bot you set up.</li>
